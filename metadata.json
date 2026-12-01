@@ -1,0 +1,6 @@
+{
+  "name": "Tuğla Kıran DX",
+  "description": "Fare ve ok tuşlarıyla oynanan, çok seviyeli DX-Ball tarzı klasik tuğla kırma arcade oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
